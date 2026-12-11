@@ -5,8 +5,9 @@ title = "kzzzl"
 
 [params]
   author = "kzzzl"
-  description = "My notes and articles about things I'm interested."
+  description = "My notes and articles about Linux, the fediverse, privacy and the tech I use. No ads, no tracking, just opinions."
   wideLayout = false
+  customCSS = ["css/custom.css"]
 
   [params.social]
     github = "https://github.com/kzzzld"

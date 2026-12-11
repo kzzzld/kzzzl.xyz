@@ -1,0 +1,36 @@
+/* Sharp corners for kzzzl.xyz
+   Loaded after the theme's main.css via [params] customCSS in hugo.toml,
+   so these ties win. The theme is left untouched. */
+
+/* Content elements */
+img,
+blockquote,
+code,
+.highlight,
+.admonition {
+  border-radius: 0;
+}
+
+/* UI chrome */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+.theme-toggle,
+.nav-toggle,
+.copy-btn,
+.post-nav__link,
+.pagination a {
+  border-radius: 0;
+}
+
+/* Cards and pills */
+.post-card,
+.post-card::before,
+.tag-pill {
+  border-radius: 0;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar-thumb {
+  border-radius: 0;
+}
